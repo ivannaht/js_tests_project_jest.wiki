@@ -5,4 +5,4 @@
 "scripts": {
     "test": "jest"
   },
-5.
+5. Create files sum.js and sum.test.js
