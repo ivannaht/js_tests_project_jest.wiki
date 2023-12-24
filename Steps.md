@@ -6,3 +6,4 @@
     "test": "jest"
   },
 5. Create files sum.js and sum.test.js
+6. js_tests_project_jest git:(main) ✗ npm test
